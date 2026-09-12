@@ -2,7 +2,7 @@
 
 I’m a **former Accountant** who took a bold step into the world of **Cybersecurity and Networking** — driven by curiosity, discipline, and a passion for protecting systems and people.  
 With my background in finance, I bring precision and an analytical mindset to everything I do.  
-Now I’m a **Cybersecurity Student** dedicated to mastering secure networks, Linux systems, and ethical hacking.  
+Now I’m a cybersecurity and networking student focused on building practical expertise in secure networks, Windows and Linux environments, Active Directory, vulnerability management, and security operations.
 
 Outside of tech, I love **cooking, reading, and spending time with my family** — they keep me grounded and motivated to keep learning every day.  
 
@@ -10,12 +10,12 @@ Outside of tech, I love **cooking, reading, and spending time with my family** �
 
 ## 🚀 What I’m Working On
 
-- Building and troubleshooting **Cisco network labs** with Packet Tracer  
-- Practicing **ethical hacking** and SOC analysis on TryHackMe  
-- Strengthening my **Linux administration and security** skills (Kali & Ubuntu)  
-- Exploring **network defense tools** like Wireshark, Snort, and Zeek  
-- Documenting my **cybersecurity journey** and projects on GitHub  
-- Expanding my professional network to **learn, grow, and share knowledge**
+- Building and troubleshooting networking labs with Cisco Packet Tracer
+- Strengthening Windows Server and Active Directory administration skills
+- Developing practical Linux administration and security skills
+- Practicing vulnerability management, endpoint security, and incident response concepts
+- Documenting hands-on cybersecurity and networking projects on GitHub
+- Continuously improving technical communication, troubleshooting, and security analysis skills
 
 ---
 
